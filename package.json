@@ -4,7 +4,7 @@
   "description": "Experimental library serializing/deserializing Autodesk Forge models to/from gltf/sqlite.",
   "main": "lib/index.js",
   "engines": {
-    "node": ">=10.15.0"
+    "node": ">=20.17.0"
   },
   "scripts": {
     "build": "tsc",
@@ -31,12 +31,32 @@
     "@types/fs-extra": "^8.0.0",
     "@types/sqlite3": "^3.1.5",
     "typedoc": "^0.15.0",
-    "typescript": "^3.6.3"
+    "typescript": "^5.9.0"
   },
   "dependencies": {
-    "forge-convert-utils": "^1.0.2",
-    "forge-server-utils": "^7.2.1",
+    "forge-convert-utils": "^1.2.1",
+    "forge-server-utils": "^7.3.0",
     "fs-extra": "^8.1.0",
-    "sqlite3": "^4.1.0"
+    "sqlite3": "^6.0.1"
+  },
+  "resolutions": {
+    "axios": "^0.36.0",
+    "adm-zip": "^0.6.1",
+    "form-data": "^2.5.7",
+    "tar": "^8.1.9",
+    "handlebars": "^4.7.10",
+    "lodash": "^4.18.0",
+    "qs": "^6.16.0",
+    "follow-redirects": "^1.16.0",
+    "minimatch": "^3.1.4",
+    "brace-expansion": "^1.1.18",
+    "uuid": "^11.1.1",
+    "marked": "^4.0.10",
+    "highlight.js": "^10.4.1",
+    "shelljs": "^0.8.5",
+    "underscore": "^1.13.8",
+    "minimist": "^1.2.6",
+    "requirejs": "^2.3.7",
+    "ansi-regex": "^4.1.1"
   }
 }
